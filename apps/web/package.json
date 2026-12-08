@@ -16,7 +16,7 @@
 	"dependencies": {
 		"@astral-sh/ruff-wasm-web": "^0.17.6",
 		"@hookform/resolvers": "^5.9.2",
-		"@reduxjs/toolkit": "^2.15.0",
+		"@reduxjs/toolkit": "^2.16.0",
 		"@splidejs/react-splide": "^0.7.12",
 		"@stomp/stompjs": "^7.5.0",
 		"@tanstack/react-query": "^5.108.4",
@@ -29,7 +29,7 @@
 		"@workspace/lib": "workspace:*",
 		"@workspace/ui": "workspace:*",
 		"@xyflow/react": "^12.12.1",
-		"axios": "^1.21.1",
+		"axios": "^1.22.0",
 		"blockly": "^12.5.1",
 		"clsx": "^2.1.1",
 		"date-fns": "^4.4.0",
